@@ -8,3 +8,4 @@ Senior Systems Analyst (SA/BSA) · Senior .NET Full-Stack Engineer · Technical 
 - 中文履歷: https://j172.tw/zh-Hant/
 - LinkedIn: https://www.linkedin.com/in/j1720728/
 - CakeResume: https://www.cake.me/resumes/j172
+- Claude: https://claude.ai/u/jayj172
